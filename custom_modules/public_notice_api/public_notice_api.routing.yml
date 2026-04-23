@@ -1,0 +1,7 @@
+public_notice_api.list:
+  path: '/api/public-notices'
+  defaults:
+    _controller: '\Drupal\public_notice_api\Controller\PublicNoticeController::list'
+    _title: 'Public Notices API'
+  requirements:
+    _permission: 'access content'

@@ -1,0 +1,5 @@
+name: Public Notice API
+core_version_requirement: ^10 || ^11
+type: module
+description: Provides mock public notice API endpoint for enterprise Drupal CMS portfolio.
+package: Custom
